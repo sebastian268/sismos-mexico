@@ -1,0 +1,9 @@
+# Generado por claude
+
+# Datos (se descargan de Kaggle)
+*.csv
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+.venv/
